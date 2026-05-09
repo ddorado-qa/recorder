@@ -1,0 +1,77 @@
+{
+  "route": "/admin/users/123/edit",
+  "timestamp": "2026-05-09T12:00:00.000Z",
+  "hoveredElement": {
+    "tagName": "button",
+    "role": "button",
+    "ariaLabel": "Save changes",
+    "classes": ["bx--btn", "bx--btn--primary"],
+    "attributes": {
+      "type": "submit",
+      "data-testid": "user-edit-save"
+    },
+    "innerText": "Save"
+  },
+  "semanticRoot": {
+    "tagName": "form",
+    "id": "edit_user_123",
+    "classes": ["bx--form"],
+    "attributes": {
+      "data-controller": "user-form",
+      "action": "/admin/users/123",
+      "method": "post"
+    },
+    "innerText": "Edit User..."
+  },
+  "semanticType": "form",
+  "ancestors": [
+    {
+      "tagName": "div",
+      "classes": ["bx--modal-footer"],
+      "attributes": {}
+    }
+  ],
+  "interactiveElements": [
+    {
+      "tagName": "input",
+      "attributes": { "name": "user[email]", "type": "text" }
+    },
+    {
+      "tagName": "button",
+      "attributes": { "type": "submit" }
+    }
+  ],
+  "labels": ["Email Address"],
+  "cleanedDom": {
+    "tagName": "form",
+    "attributes": { "data-controller": "user-form" },
+    "children": [
+      {
+        "tagName": "div",
+        "children": [
+          { "type": "text", "value": "Email Address" },
+          { "tagName": "input", "attributes": { "name": "user[email]" } }
+        ]
+      },
+      {
+        "tagName": "button",
+        "attributes": { "data-testid": "user-edit-save" },
+        "children": [{ "type": "text", "value": "Save" }]
+      }
+    ]
+  },
+  "locatorCandidates": [
+    { "type": "testid", "value": "user-edit-save", "score": 100 },
+    { "type": "role", "value": "button[aria-label=\"Save changes\"]", "score": 90 },
+    { "type": "text", "value": "Save", "score": 70 }
+  ],
+  "vueHints": [
+    {
+      "componentName": "UserEditForm",
+      "props": { "userId": 123 }
+    }
+  ],
+  "railsHints": [
+    { "controller": "user-form" }
+  ]
+}
